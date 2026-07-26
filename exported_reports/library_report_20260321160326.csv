@@ -1,0 +1,187 @@
+Record ID,Student Name,Book Title,Borrow Date,Due Date,Return Date,Status,Overdue Days,Fine Amount
+BR0016,Arun Pillai,Python Crash Course,2026-01-03,2026-01-13,2026-01-09,Returned On Time,0,0
+BR0135,Arun Pillai,C Programming Language,2026-01-03,2026-01-13,2026-01-12,Returned On Time,0,0
+BR0083,Vignesh Raj,Code Complete,2026-01-04,2026-01-14,2026-01-21,Returned Late,7,35
+BR0087,Vignesh Raj,Python Crash Course,2026-01-06,2026-01-16,2026-01-09,Returned On Time,0,0
+BR0062,Lokesh Singh,Site Reliability Engineering,2026-01-07,2026-01-17,2026-01-14,Returned On Time,0,0
+BR0097,Ramya Nair,Flask Web Development,2026-01-07,2026-01-17,2026-01-12,Returned On Time,0,0
+BR0004,Yash Prasad,AWS for Solutions Architects,2026-01-08,2026-01-18,2026-01-13,Returned On Time,0,0
+BR0007,Shalini Menon,The Pragmatic Programmer,2026-01-08,2026-01-18,2026-03-20,Returned Late,61,305
+BR0043,Reshma Nair,Database System Concepts,2026-01-08,2026-01-18,2026-01-17,Returned On Time,0,0
+BR0080,Janani Nair,Understanding Machine Learning,2026-01-08,2026-01-18,2026-01-18,Returned On Time,0,0
+BR0115,Niharika Menon,Working Effectively with Legacy Code,2026-01-08,2026-01-18,2026-01-23,Returned Late,5,25
+BR0146,Akash Mohan,Software Engineering at Google,2026-01-08,2026-01-18,2026-01-18,Returned On Time,0,0
+BR0055,Mithun Srinivasan,AWS Certified Cloud Practitioner Study Guide,2026-01-09,2026-01-19,2026-01-14,Returned On Time,0,0
+BR0110,Yash Prasad,Learning SQL,2026-01-09,2026-01-19,2026-01-23,Returned Late,4,20
+BR0123,Rithik Menon,Python Crash Course,2026-01-09,2026-01-19,,Overdue,61,305
+BR0131,Lokesh Prasad,The Pragmatic Programmer,2026-01-09,2026-01-19,2026-01-24,Returned Late,5,25
+BR0148,Rithik Menon,Clean Code,2026-01-09,2026-01-19,2026-01-25,Returned Late,6,30
+BR0109,Arjun Prasad,Domain-Driven Design,2026-01-10,2026-01-20,2026-01-16,Returned On Time,0,0
+BR0134,Harsha Sharma,The Pragmatic Programmer,2026-01-10,2026-01-20,2026-01-17,Returned On Time,0,0
+BR0091,Sharath Jain,Grokking Algorithms,2026-01-12,2026-01-22,2026-01-20,Returned On Time,0,0
+BR0100,Aarthi Menon,MongoDB: The Definitive Guide,2026-01-12,2026-01-22,2026-01-18,Returned On Time,0,0
+BR0136,Surya Rao,The Pragmatic Programmer,2026-01-12,2026-01-22,2026-01-15,Returned On Time,0,0
+BR0141,Ishaan Krishna,Cloud Native DevOps with Kubernetes,2026-01-12,2026-01-22,2026-01-22,Returned On Time,0,0
+BR0180,Ramya Anand,Data Science for Business,2026-01-12,2026-01-22,2026-01-29,Returned Late,7,35
+BR0178,Nivetha Mohan,AWS Certified Cloud Practitioner Study Guide,2026-01-13,2026-01-23,2026-01-20,Returned On Time,0,0
+BR0050,Harini Nair,AWS Certified Cloud Practitioner Study Guide,2026-01-14,2026-01-24,2026-01-23,Returned On Time,0,0
+BR0066,Riya Kannan,Data Science for Business,2026-01-14,2026-01-24,2026-01-17,Returned On Time,0,0
+BR0068,Surya Kannan,Architecting the Cloud,2026-01-14,2026-01-24,2026-01-23,Returned On Time,0,0
+BR0121,Nivetha Subramanian,Machine Learning Engineering,2026-01-14,2026-01-24,2026-01-22,Returned On Time,0,0
+BR0129,Ishaan Devi,C Programming Language,2026-01-14,2026-01-24,2026-01-28,Returned Late,4,20
+BR0151,Ananya Prasad,Interpretable Machine Learning,2026-01-14,2026-01-24,2026-01-31,Returned Late,7,35
+BR0060,Priya Reddy,Effective Java,2026-01-15,2026-01-25,,Overdue,55,275
+BR0082,Niharika Menon,Think Stats,2026-01-15,2026-01-25,,Overdue,55,275
+BR0096,Arun Pillai,"Cloud Computing: Concepts, Technology & Architecture",2026-01-15,2026-01-25,,Overdue,55,275
+BR0118,Ananya Singh,Discrete Mathematics and Its Applications,2026-01-15,2026-01-25,2026-01-27,Returned Late,2,10
+BR0001,Niharika Das,Accelerate,2026-01-16,2026-01-26,,Overdue,54,270
+BR0042,Arun Nair,Programming Pearls,2026-01-16,2026-01-26,2026-01-31,Returned Late,5,25
+BR0116,Aarthi Mohan,"Cloud Computing: Concepts, Technology & Architecture",2026-01-16,2026-01-26,2026-01-26,Returned On Time,0,0
+BR0159,Koushik Mohan,Refactoring,2026-01-18,2026-01-28,2026-01-23,Returned On Time,0,0
+BR0112,Sandhya Reddy,Artificial Intelligence: A Modern Approach,2026-01-19,2026-01-29,2026-01-24,Returned On Time,0,0
+BR0150,Shalini Pillai,Introduction to Algorithms,2026-01-19,2026-01-29,2026-01-23,Returned On Time,0,0
+BR0154,Koushik Venkatesh,Grokking Algorithms,2026-01-19,2026-01-29,2026-01-24,Returned On Time,0,0
+BR0022,Priya Reddy,Linear Algebra and Learning from Data,2026-01-21,2026-01-31,2026-01-27,Returned On Time,0,0
+BR0162,Vignesh Raj,Think Stats,2026-01-21,2026-01-31,2026-01-28,Returned On Time,0,0
+BR0166,Mithun Srinivasan,Domain-Driven Design,2026-01-21,2026-01-31,2026-01-24,Returned On Time,0,0
+BR0029,Yash Menon,AWS for Solutions Architects,2026-01-22,2026-02-01,2026-02-03,Returned Late,2,10
+BR0078,Surya Kannan,Effective DevOps,2026-01-22,2026-02-01,2026-02-01,Returned On Time,0,0
+BR0106,Harsha Babu,Database Internals,2026-01-22,2026-02-01,,Overdue,48,240
+BR0124,Priya Reddy,Linear Algebra and Learning from Data,2026-01-22,2026-02-01,2026-02-05,Returned Late,4,20
+BR0149,Aditya Jain,Mastering AWS Cost Optimization,2026-01-22,2026-02-01,2026-01-27,Returned On Time,0,0
+BR0153,Vishal Raj,Calculus,2026-01-22,2026-02-01,2026-01-26,Returned On Time,0,0
+BR0009,Lokesh Prasad,AWS Certified Cloud Practitioner Study Guide,2026-01-23,2026-02-02,,Overdue,47,235
+BR0061,Mithun Balan,C Programming Language,2026-01-23,2026-02-02,2026-01-27,Returned On Time,0,0
+BR0033,Aditya Jain,Introduction to Probability,2026-01-24,2026-02-03,,Overdue,46,230
+BR0099,Koushik Venkatesh,Mastering AWS Cost Optimization,2026-01-24,2026-02-03,2026-02-03,Returned On Time,0,0
+BR0014,Yamini Pillai,CISSP Official Study Guide,2026-01-25,2026-02-04,2026-02-01,Returned On Time,0,0
+BR0024,Koushik Mohan,MongoDB: The Definitive Guide,2026-01-25,2026-02-04,2026-02-12,Returned Late,8,40
+BR0045,Deepa Reddy,Practical Malware Analysis,2026-01-25,2026-02-04,2026-02-09,Returned Late,5,25
+BR0035,Harini Patel,Clean Code,2026-01-26,2026-02-05,2026-02-04,Returned On Time,0,0
+BR0172,Lavanya Raman,Docker Deep Dive,2026-01-26,2026-02-05,2026-02-07,Returned Late,2,10
+BR0053,Reshma Nair,Software Engineering at Google,2026-01-27,2026-02-06,2026-02-06,Returned On Time,0,0
+BR0054,Aarthi Babu,AWS Certified Cloud Practitioner Study Guide,2026-01-27,2026-02-06,2026-02-04,Returned On Time,0,0
+BR0079,Divya Jain,Grokking Algorithms,2026-01-27,2026-02-06,,Overdue,43,215
+BR0038,Ramya Nair,JavaScript: The Good Parts,2026-01-28,2026-02-07,2026-02-10,Returned Late,3,15
+BR0063,Arun Nair,Think Bayes,2026-01-28,2026-02-07,2026-02-03,Returned On Time,0,0
+BR0173,Akash Nair,C Programming Language,2026-01-28,2026-02-07,,Overdue,42,210
+BR0003,Aditya Das,Mastering AWS Cost Optimization,2026-01-29,2026-02-08,2026-02-13,Returned Late,5,25
+BR0072,Mithun Balan,Machine Learning Engineering,2026-01-29,2026-02-08,2026-02-03,Returned On Time,0,0
+BR0111,Divya Pillai,Feature Engineering for Machine Learning,2026-01-30,2026-02-09,2026-02-13,Returned Late,4,20
+BR0132,Aditya Das,Security Engineering,2026-01-30,2026-02-09,2026-02-11,Returned Late,2,10
+BR0011,Divya Jain,Docker Deep Dive,2026-01-31,2026-02-10,2026-02-10,Returned On Time,0,0
+BR0032,Aditya Das,Effective DevOps,2026-01-31,2026-02-10,2026-02-10,Returned On Time,0,0
+BR0086,Rithik Das,Artificial Intelligence for Humans,2026-02-01,2026-02-11,2026-02-18,Returned Late,7,35
+BR0095,Arjun Raman,Head First Design Patterns,2026-02-01,2026-02-11,2026-02-09,Returned On Time,0,0
+BR0156,Sharath Jain,Clean Code,2026-02-01,2026-02-11,2026-02-08,Returned On Time,0,0
+BR0028,Arjun Subramanian,Programming Pearls,2026-02-02,2026-02-12,2026-02-10,Returned On Time,0,0
+BR0073,Yamini Jain,C Programming Language,2026-02-02,2026-02-12,2026-02-17,Returned Late,5,25
+BR0093,Meena Balan,Learning SQL,2026-02-02,2026-02-12,2026-02-10,Returned On Time,0,0
+BR0165,Lokesh Menon,Learning SQL,2026-02-02,2026-02-12,2026-02-12,Returned On Time,0,0
+BR0070,Akash Nair,Grokking Algorithms,2026-02-04,2026-02-14,2026-02-13,Returned On Time,0,0
+BR0158,Ishaan Krishna,Fullstack Vue,2026-02-04,2026-02-14,2026-02-14,Returned On Time,0,0
+BR0169,Ramya Nair,SQL Queries for Mere Mortals,2026-02-04,2026-02-14,2026-02-20,Returned Late,6,30
+BR0174,Priya Reddy,Introduction to Probability,2026-02-04,2026-02-14,2026-02-10,Returned On Time,0,0
+BR0048,Sharath Kannan,Grokking Algorithms,2026-02-05,2026-02-15,2026-02-12,Returned On Time,0,0
+BR0052,Madhan Kumar,Clean Code,2026-02-06,2026-02-16,2026-02-12,Returned On Time,0,0
+BR0077,Siddharth Pillai,Serverless Architectures on AWS,2026-02-06,2026-02-16,2026-02-21,Returned Late,5,25
+BR0127,Lokesh Singh,Docker Deep Dive,2026-02-06,2026-02-16,2026-02-21,Returned Late,5,25
+BR0177,Lokesh Singh,Database Internals,2026-02-06,2026-02-16,2026-02-23,Returned Late,7,35
+BR0027,Nivetha Subramanian,Cloud Native DevOps with Kubernetes,2026-02-07,2026-02-17,2026-02-25,Returned Late,8,40
+BR0036,Aarthi Menon,Serverless Architectures on AWS,2026-02-07,2026-02-17,2026-02-24,Returned Late,7,35
+BR0094,Ananya Singh,Introduction to Algorithms,2026-02-07,2026-02-17,2026-02-10,Returned On Time,0,0
+BR0117,Aditya Das,C Programming Language,2026-02-07,2026-02-17,2026-02-23,Returned Late,6,30
+BR0056,Koushik Mohan,Cloud FinOps,2026-02-08,2026-02-18,2026-02-18,Returned On Time,0,0
+BR0069,Shruti Balan,Learning Web Design,2026-02-08,2026-02-18,2026-02-25,Returned Late,7,35
+BR0075,Lokesh Prasad,Clean Code,2026-02-09,2026-02-19,2026-02-16,Returned On Time,0,0
+BR0017,Ananya Prasad,All of Statistics,2026-02-10,2026-02-20,2026-02-19,Returned On Time,0,0
+BR0019,Aditya Kannan,The Alignment Problem,2026-02-10,2026-02-20,2026-02-19,Returned On Time,0,0
+BR0031,Divya Jain,Linear Algebra and Learning from Data,2026-02-10,2026-02-20,2026-02-27,Returned Late,7,35
+BR0104,Harini Patel,Clean Code,2026-02-10,2026-02-20,2026-02-22,Returned Late,2,10
+BR0040,Yamini Pillai,Cloud Native DevOps with Kubernetes,2026-02-11,2026-02-21,2026-02-14,Returned On Time,0,0
+BR0064,Ishaan Devi,Grokking Algorithms,2026-02-11,2026-02-21,2026-02-18,Returned On Time,0,0
+BR0085,Aditya Jain,Designing Data-Intensive Applications,2026-02-12,2026-02-22,2026-03-02,Returned Late,8,40
+BR0142,Harini Suresh,Refactoring,2026-02-12,2026-02-22,2026-02-16,Returned On Time,0,0
+BR0046,Aarthi Mohan,Think Bayes,2026-02-13,2026-02-23,,Overdue,26,130
+BR0113,Harini Menon,Security Engineering,2026-02-13,2026-02-23,2026-02-20,Returned On Time,0,0
+BR0012,Rithik Raman,Programming Pearls,2026-02-14,2026-02-24,2026-02-18,Returned On Time,0,0
+BR0084,Arun Nair,Think Bayes,2026-02-15,2026-02-25,2026-03-04,Returned Late,7,35
+BR0139,Koushik Venkatesh,Calculus,2026-02-15,2026-02-25,2026-02-20,Returned On Time,0,0
+BR0152,Priya Reddy,Linear Algebra and Learning from Data,2026-02-15,2026-02-25,,Overdue,24,120
+BR0171,Yash Menon,Architecting the Cloud,2026-02-15,2026-02-25,2026-02-28,Returned Late,3,15
+BR0176,Arjun Subramanian,Designing Data-Intensive Applications,2026-02-15,2026-02-25,,Overdue,24,120
+BR0037,Sharath Subramanian,HTML and CSS: Design and Build Websites,2026-02-16,2026-02-26,2026-02-20,Returned On Time,0,0
+BR0140,Koushik Venkatesh,Linear Algebra and Learning from Data,2026-02-16,2026-02-26,2026-03-01,Returned Late,3,15
+BR0179,Aditya Raj,Clean Code,2026-02-16,2026-02-26,2026-02-24,Returned On Time,0,0
+BR0008,Arjun Prasad,AWS Certified Cloud Practitioner Study Guide,2026-02-17,2026-02-27,2026-03-06,Returned Late,7,35
+BR0101,Aditya Jain,Cloud Native DevOps with Kubernetes,2026-02-18,2026-02-28,2026-02-27,Returned On Time,0,0
+BR0138,Riya Kannan,Code Complete,2026-02-18,2026-02-28,2026-02-22,Returned On Time,0,0
+BR0147,Sanjay Jain,Probabilistic Machine Learning,2026-02-19,2026-03-01,,Overdue,20,100
+BR0161,Siddharth Pillai,Serverless Architectures on AWS,2026-02-19,2026-03-01,2026-02-23,Returned On Time,0,0
+BR0018,Madhan Kumar,Discrete Mathematics and Its Applications,2026-02-20,2026-03-02,2026-03-05,Returned Late,3,15
+BR0089,Rakesh Subramanian,The Pragmatic Programmer,2026-02-20,2026-03-02,2026-02-26,Returned On Time,0,0
+BR0023,Arun Nair,Linear Algebra and Learning from Data,2026-02-21,2026-03-03,2026-02-27,Returned On Time,0,0
+BR0076,Akash Venkatesh,Artificial Intelligence: A Modern Approach,2026-02-21,2026-03-03,2026-02-26,Returned On Time,0,0
+BR0041,Aditya Jain,Designing Data-Intensive Applications,2026-02-22,2026-03-04,,Overdue,17,85
+BR0057,Aarthi Mohan,Introduction to Linear Algebra,2026-02-23,2026-03-05,2026-02-26,Returned On Time,0,0
+BR0137,Arun Prasad,The Pragmatic Programmer,2026-02-23,2026-03-05,2026-03-12,Returned Late,7,35
+BR0010,Rithik Menon,Machine Learning with PyTorch and Scikit-Learn,2026-02-24,2026-03-06,2026-03-10,Returned Late,4,20
+BR0071,Keerthana Venkatesh,MongoDB: The Definitive Guide,2026-02-24,2026-03-06,2026-03-04,Returned On Time,0,0
+BR0107,Vignesh Raj,JavaScript: The Good Parts,2026-02-24,2026-03-06,,Overdue,15,75
+BR0155,Rakesh Subramanian,C Programming Language,2026-02-24,2026-03-06,2026-03-02,Returned On Time,0,0
+BR0030,Lavanya Raman,Linear Algebra and Learning from Data,2026-02-25,2026-03-07,2026-02-28,Returned On Time,0,0
+BR0044,Niharika Menon,Blue Team Handbook,2026-02-25,2026-03-07,2026-03-09,Returned Late,2,10
+BR0005,Shruti Balan,Serverless Architectures on AWS,2026-02-26,2026-03-08,2026-03-02,Returned On Time,0,0
+BR0026,Meena Reddy,Life 3.0,2026-02-26,2026-03-08,2026-03-16,Returned Late,8,40
+BR0120,Siddharth Pillai,Mastering AWS Cost Optimization,2026-02-26,2026-03-08,2026-03-05,Returned On Time,0,0
+BR0015,Akash Subramanian,Refactoring,2026-02-27,2026-03-09,2026-03-03,Returned On Time,0,0
+BR0119,Madhan Kumar,Linear Algebra and Learning from Data,2026-02-27,2026-03-09,2026-03-05,Returned On Time,0,0
+BR0175,Ananya Prasad,The Pragmatic Programmer,2026-02-27,2026-03-09,,Overdue,12,60
+BR0020,Shalini Pillai,Clean Code,2026-02-28,2026-03-10,2026-03-18,Returned Late,8,40
+BR0108,Akash Nair,Introduction to Linear Algebra,2026-02-28,2026-03-10,2026-03-06,Returned On Time,0,0
+BR0160,Priya Menon,Programming Pearls,2026-03-01,2026-03-11,,Overdue,10,50
+BR0163,Yamini Jain,Docker Deep Dive,2026-03-01,2026-03-11,2026-03-05,Returned On Time,0,0
+BR0090,Surya Rao,Think Bayes,2026-03-02,2026-03-12,2026-03-05,Returned On Time,0,0
+BR0092,Koushik Patel,CISSP Official Study Guide,2026-03-02,2026-03-12,,Overdue,9,45
+BR0039,Yamini Pillai,Mastering AWS Cost Optimization,2026-03-03,2026-03-13,2026-03-19,Returned Late,6,30
+BR0047,Ramya Anand,AWS Certified Cloud Practitioner Study Guide,2026-03-03,2026-03-13,2026-03-12,Returned On Time,0,0
+BR0074,Rithik Menon,C Programming Language,2026-03-03,2026-03-13,,Overdue,8,40
+BR0157,Vishal Raj,Clean Code,2026-03-03,2026-03-13,2026-03-20,Returned Late,7,35
+BR0067,Riya Devi,MongoDB: The Definitive Guide,2026-03-04,2026-03-14,2026-03-14,Returned On Time,0,0
+BR0103,Harsha Babu,Machine Learning with PyTorch and Scikit-Learn,2026-03-04,2026-03-14,2026-03-12,Returned On Time,0,0
+BR0114,Koushik Venkatesh,"Cloud Computing: Concepts, Technology & Architecture",2026-03-04,2026-03-14,2026-03-12,Returned On Time,0,0
+BR0049,Vishal Raj,Discrete Mathematics and Its Applications,2026-03-06,2026-03-16,2026-03-12,Returned On Time,0,0
+BR0081,Meena Balan,Continuous Delivery,2026-03-07,2026-03-17,2026-03-20,Returned Late,3,15
+BR0065,Niharika Kumar,Think Bayes,2026-03-08,2026-03-18,2026-03-18,Returned On Time,0,0
+BR0143,Ramya Anand,Grokking Algorithms,2026-03-08,2026-03-18,2026-03-18,Returned On Time,0,0
+BR0144,Sharath Jain,Introduction to Linear Algebra,2026-03-08,2026-03-18,2026-03-11,Returned On Time,0,0
+BR0145,Vishal Raj,Introduction to Probability,2026-03-08,2026-03-18,2026-03-11,Returned On Time,0,0
+BR0021,Rakesh Subramanian,Calculus,2026-03-09,2026-03-19,2026-03-25,Returned Late,6,30
+BR0059,Aarthi Babu,MongoDB: The Definitive Guide,2026-03-10,2026-03-20,2026-03-20,Returned On Time,0,0
+BR0025,Deepa Reddy,SQL Queries for Mere Mortals,2026-03-11,2026-03-21,2026-03-20,Returned On Time,0,0
+BR0133,Aditya Jain,Python Crash Course,2026-03-11,2026-03-21,2026-03-21,Returned On Time,0,0
+BR0164,Madhan Kumar,Node.js Design Patterns,2026-03-11,2026-03-21,2026-03-21,Returned On Time,0,0
+BR0167,Janani Nair,Machine Learning Engineering,2026-03-11,2026-03-21,2026-03-16,Returned On Time,0,0
+BR0013,Akash Subramanian,Working Effectively with Legacy Code,2026-03-12,2026-03-22,,Borrowed,0,0
+BR0105,Arjun Raman,Security Engineering,2026-03-12,2026-03-22,,Borrowed,0,0
+BR0098,Siddharth Pillai,Think Stats,2026-03-13,2026-03-23,,Borrowed,0,0
+BR0002,Riya Krishna,All of Statistics,2026-03-14,2026-03-24,,Borrowed,0,0
+BR0051,Keerthana Venkatesh,High Performance MySQL,2026-03-14,2026-03-24,,Borrowed,0,0
+BR0168,Niharika Menon,Flask Web Development,2026-03-14,2026-03-24,,Borrowed,0,0
+BR0058,Akash Mohan,HTML and CSS: Design and Build Websites,2026-03-15,2026-03-25,,Borrowed,0,0
+BR0122,Vignesh Anand,The Pragmatic Programmer,2026-03-15,2026-03-25,2026-03-21,Returned On Time,0,0
+BR0126,Koushik Suresh,JavaScript: The Good Parts,2026-03-15,2026-03-25,,Borrowed,0,0
+BR0034,Rithik Das,Programming Pearls,2026-03-16,2026-03-26,,Borrowed,0,0
+BR0088,Ishaan Devi,Discrete Mathematics and Its Applications,2026-03-16,2026-03-26,,Borrowed,0,0
+BR0128,Sandhya Reddy,Artificial Intelligence: A Modern Approach,2026-03-16,2026-03-26,,Borrowed,0,0
+BR0130,Shruti Balan,Design Patterns,2026-03-16,2026-03-26,,Borrowed,0,0
+BR0125,Koushik Suresh,AWS for Solutions Architects,2026-03-17,2026-03-27,,Borrowed,0,0
+BR0006,Nivetha Mohan,Probabilistic Machine Learning,2026-03-18,2026-03-28,,Borrowed,0,0
+BR0102,Deepa Reddy,Cloud FinOps,2026-03-18,2026-03-28,,Borrowed,0,0
+BR0170,Lokesh Menon,CISSP Official Study Guide,2026-03-18,2026-03-28,,Borrowed,0,0
+c6c99c52,student1,Artificial Intelligence: A Modern Approach,2026-03-20,2026-03-30,2026-03-20,Returned On Time,0,0
+90717df1,student1,Life 3.0,2026-03-20,2026-03-30,,Borrowed,0,0
+771504bd,Yash Prasad,CISSP Official Study Guide,2026-03-21,2026-03-31,,Borrowed,0,0
+e66ba81f,student1,Artificial Intelligence: A Modern Approach,2026-03-01,2026-03-11,2026-03-16,Returned Late,5,25
+5a1496d5,student1,Artificial Intelligence: A Modern Approach,2026-03-01,2026-03-11,2026-03-16,Returned Late,5,25
+1dd4961f,student1,Artificial Intelligence: A Modern Approach,2026-03-01,2026-03-11,2026-03-16,Returned Late,5,25
